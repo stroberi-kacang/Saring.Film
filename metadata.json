@@ -1,0 +1,6 @@
+{
+  "name": "SaringFilm",
+  "description": "Pemeriksa kelayakan film keluarga untuk mendeteksi Sexual Content, Nudity, Sexual Violence, dan LGBTQ+ dari berbagai sumber kredibel di internet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
